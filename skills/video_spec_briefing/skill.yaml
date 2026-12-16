@@ -1,0 +1,5 @@
+name: video_spec_briefing
+title: "Video Spec Briefing"
+description: "Fechar briefing e especificação de vídeo antes da produção para evitar retrabalho."
+category: "Creation"
+include_in_prompt: false

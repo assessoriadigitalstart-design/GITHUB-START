@@ -1,0 +1,5 @@
+name: procedural_illustration_styles
+title: "Procedural Illustration Styles"
+description: "Criar ilustração por código em estilos como tinta, aquarela, flat e halftone para capa ou fundo."
+category: "Creation"
+include_in_prompt: false

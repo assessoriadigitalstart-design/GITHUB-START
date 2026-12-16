@@ -1,0 +1,5 @@
+name: launch_brag_video
+title: "Launch Brag Video"
+description: "Criar vídeo curto de lançamento para apresentar o produto com prova visual e aprovação prévia."
+category: "Creation"
+include_in_prompt: false

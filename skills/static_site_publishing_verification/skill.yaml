@@ -1,0 +1,5 @@
+name: static_site_publishing_verification
+title: Static Site Publishing and Verification
+description: Publish or update a static website through a hosting file manager and verify the live site, its lead form and its measurement setup before calling it done.
+category: Creation
+include_in_prompt: true

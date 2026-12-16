@@ -1,0 +1,5 @@
+name: measured_motion_direction
+title: "Measured Motion Direction"
+description: "Dirigir motion com timing e easing medidos em números, de forma precisa e repetível."
+category: "Creation"
+include_in_prompt: false

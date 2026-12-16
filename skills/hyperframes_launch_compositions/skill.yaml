@@ -1,0 +1,5 @@
+name: hyperframes_launch_compositions
+title: "HyperFrames Launch Compositions"
+description: "Criar composições reutilizáveis de lançamento no estilo HyperFrames, sem executar ferramentas de terceiros."
+category: "Creation"
+include_in_prompt: false

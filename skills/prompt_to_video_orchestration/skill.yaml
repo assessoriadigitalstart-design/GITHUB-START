@@ -1,0 +1,5 @@
+name: prompt_to_video_orchestration
+title: "Prompt-to-Video Orchestration"
+description: "Orquestrar a produção completa de vídeo a partir de um prompt, com etapas e gates de aprovação."
+category: "Creation"
+include_in_prompt: false

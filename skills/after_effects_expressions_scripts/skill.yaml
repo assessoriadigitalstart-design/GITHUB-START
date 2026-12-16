@@ -1,0 +1,5 @@
+name: after_effects_expressions_scripts
+title: "After Effects Expressions and Scripts"
+description: "Criar expressões e scripts JSX prontos para o After Effects do usuário, mantendo o render local nas ferramentas já aprovadas."
+category: "Creation"
+include_in_prompt: false

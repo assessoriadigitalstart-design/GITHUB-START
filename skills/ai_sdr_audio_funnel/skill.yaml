@@ -1,0 +1,5 @@
+name: ai_sdr_audio_funnel
+title: AI SDR Audio Funnel
+description: Configure a sales agent to send prerecorded or cloned voice audios in a CRM with reply gating, consent checks and a safe test before any client hears it.
+category: Business
+include_in_prompt: true

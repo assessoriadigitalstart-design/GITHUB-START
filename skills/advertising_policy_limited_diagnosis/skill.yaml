@@ -1,0 +1,5 @@
+name: advertising_policy_limited_diagnosis
+title: "Advertising Policy Limited Diagnosis"
+description: "Diagnosticar anúncio elegível mas limitado por política, auditando campanha, assets e landing page antes de editar, apelar ou aguardar."
+category: "Marketing"
+include_in_prompt: false

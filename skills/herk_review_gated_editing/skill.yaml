@@ -1,0 +1,5 @@
+name: herk_review_gated_editing
+title: "Herk Review-Gated Editing"
+description: "Editar vídeo com portões de revisão por etapa, sem avançar sem aprovação da etapa anterior."
+category: "Creation"
+include_in_prompt: false

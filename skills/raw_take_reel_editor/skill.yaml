@@ -1,0 +1,5 @@
+name: raw_take_reel_editor
+title: "Raw Take Reel Editor"
+description: "Editar take bruto e transformá-lo em Reel vertical pronto para revisão."
+category: "Creation"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: keyboard_sound_design
+title: "Keyboard Sound Design"
+description: "Criar som discreto de teclado ou typewriter para vídeo, aprovado ouvindo antes de fechar."
+category: "Creation"
+include_in_prompt: false

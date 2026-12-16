@@ -1,0 +1,5 @@
+name: spoken_video_finishing
+title: Spoken Video Finishing
+description: Produce narrated and avatar videos with correct pronunciation, synced speech and readable text, then verify the final file before presenting it.
+category: Creation
+include_in_prompt: false
